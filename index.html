@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Abhishek Sahu — aspiring Data Analyst and developer.">
+  <title>Abhishek Sahu | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">AS<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">☀️</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Abhishek <span>Sahu</span></h1>
+        <h2>Data Analyst | Aspiring Developer</h2>
+        <p class="hero-text">I turn raw data into meaningful insights and build practical digital solutions using analytics, programming and modern tools.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn secondary" href="assets/resume.pdf" download>Download Resume</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/sahuabhisek" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/sahu-abhishek-15911b302/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:your.email@example.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="avatar">AS</div>
+        <p class="card-label">PORTFOLIO / 2026</p>
+        <h3>Curious mind.<br>Data-driven thinking.</h3>
+        <p>Learning, building and improving every day.</p>
+        <div class="hero-tags"><span>SQL</span><span>Python</span><span>Power BI</span><span>Excel</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <p class="about-text">I am an aspiring Data Analyst with a Bachelor of Computer Applications (BCA) background. I enjoy working with data, creating dashboards, writing SQL queries and using Python to explore and communicate insights. I am also developing my web development skills by building responsive, user-friendly websites.</p>
+        <div class="info-panel">
+          <p><strong>Education</strong><span>Bachelor of Computer Applications (BCA)</span></p>
+          <p><strong>Location</strong><span>Kadi, Gujarat, India</span></p>
+          <p><strong>Focus</strong><span>Data Analytics & Web Development</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p><h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">▦</div><h3>Data & BI</h3><p>Microsoft Excel · Power BI · Power Query · Google Sheets</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Python · Pandas · NumPy · Matplotlib · Seaborn</p></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Databases</h3><p>SQL · PostgreSQL · Joins · CTEs · Window Functions</p></article>
+        <article class="skill-card"><div class="skill-icon">✧</div><h3>Web Development</h3><p>HTML5 · CSS3 · JavaScript ES6+</p></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Tools</h3><p>Git · GitHub · VS Code · Jupyter Notebook</p></article>
+        <article class="skill-card"><div class="skill-icon">✦</div><h3>AI Tools</h3><p>ChatGPT · Claude · Gemini · Copilot · NotebookLM</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">SOME THINGS I'VE BUILT</p><h2 class="section-title">Featured <span>Projects</span></h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-art art-blue">POWER BI</div>
+          <div class="project-content"><p class="project-type">BUSINESS INTELLIGENCE</p><h3>Blinkit Sales Dashboard</h3><p>Interactive dashboard to explore sales performance, product categories and outlet-level metrics.</p><div class="tags"><span>Power BI</span><span>DAX</span><span>Data Modeling</span></div><button class="text-button project-detail" data-project="blinkit">View details ↗</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-purple">SQL + POWER BI</div>
+          <div class="project-content"><p class="project-type">END-TO-END ANALYTICS</p><h3>Pizza Sales Analysis</h3><p>Analyzed order and revenue patterns using SQL queries and a Power BI dashboard.</p><div class="tags"><span>PostgreSQL</span><span>Power BI</span><span>SQL</span></div><button class="text-button project-detail" data-project="pizza">View details ↗</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-green">PYTHON</div>
+          <div class="project-content"><p class="project-type">DATA ANALYSIS</p><h3>Customer Behavior Analysis</h3><p>Explored customer data to identify behavior patterns and communicate findings through visualizations.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Visualization</span></div><button class="text-button project-detail" data-project="customer">View details ↗</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-orange">EXCEL DASHBOARD</div>
+          <div class="project-content"><p class="project-type">REPORTING & MIS</p><h3>Hospital Emergency Room Dashboard</h3><p>Created an Excel dashboard to summarize emergency room activity and key operational metrics.</p><div class="tags"><span>Excel</span><span>Pivot Tables</span><span>Charts</span></div><button class="text-button project-detail" data-project="hospital">View details ↗</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Have a project in <span>mind?</span></h2>
+      <p class="contact-copy">I’m interested in entry-level Data Analyst, BI Analyst and junior developer opportunities. Feel free to connect.</p>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:your.email@example.com">Send an Email</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/sahu-abhishek-15911b302/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>© <span id="year"></span> Abhishek Sahu. Built with HTML, CSS & JavaScript.</p><a href="#home">Back to top ↑</a></div></footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Close dialog">×</button><p class="eyebrow">PROJECT DETAILS</p><h2 id="modalTitle"></h2><p id="modalDescription"></p><p class="modal-note">Add your GitHub repository or live demo link to this project card when available.</p></div>
+  </div>
+</body>
+</html>
